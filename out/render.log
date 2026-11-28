@@ -1,0 +1,24 @@
+drawing with: ANGLE (Intel, Intel(R) UHD Graphics 600 (0x00003185) Direct3D11 vs_5_0 ps_5_0, D3D11)
+places: first video in the history
+soundtrack: own music, room bed, -15.0 LUFS -> out/mix.wav
+checking every frame before drawing (nothing is drawn yet; usually under 2 minutes)...
+checking 15%checking 29%checking 44%checking 58%checking 73%checking 87%MOVED: optometrist was inside a prop in line 17; moved to a clear spot (6.6, -33.5)
+checking 100%checked 2066 frames in 234 s: 448 frame(s) with notes (listed at the end)
+
+PACE NOTES (the video is still made; --strict refuses):
+PLAN: line 6 shot 1 plans "me" in the picture ("rosa sits on bed, lifts a beetle onto a leaf"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 6 shot 4 plans "me" in the picture ("Me sits on bed, Rosa shows off cat names on wall"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+PLAN: line 6 shot 5 plans "me" in the picture ("Rosa pushes whole fry carton to Me, keeps none"), but me is never on screen in that line. Show them (d.show + a shot aimed at them), or fix the plan.
+ESTIMATE (first guess): about 11.8 hours from now to finish this 69 s video on this computer (11.1 s a frame).
+brightness: 118 of 255 (the playbook's daylight is about 110+)
+rendering 0%  (0s of 69s)   [page] STAB 0.87s shot 0:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 0.87s shot 0:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 0.87s shot 0:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 0.87s shot 0:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 0.87s shot 0:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 0.87s shot 0:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 0.87s shot 0:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+[page] STAB 0.87s shot 0:1:: POP: scenery Mesh vanished mid-shot [worldCut (lifted out of the shot)]
+rendering 1%  (1s of 69s)   rendering 3%  (2s of 69s, about 106 min left)   
+ESTIMATE: about 72 minutes from now to finish (measured on the first 3 s drawn: 0.5 frames a second).
+rendering 4%  (3s of 69s, about 103 min left)   rendering 6%  (4s of 69s, about 87 min left)   rendering 7%  (5s of 69s, about 77 min left)   rendering 9%  (6s of 69s, about 71 min left)   
