@@ -1,529 +1,268 @@
 {
-  "kind": "town",
+  "kind": "own",
   "look": "natural",
   "fps": 60,
   "beats": [
     {
-      "style": "town",
-      "line": "In this town, every compliment makes the person GLOW.",
-      "place": "the shop street",
+      "style": "bunker",
+      "line": "You're broke. Rent's late. Your car got repo'd. Then a black card slides under your door.",
+      "place": "city street night",
       "shots": [
         {
           "on": 0,
           "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": "neutral",
-          "does": "walks down the market street, past glowing awnings"
-        },
-        {
-          "on": "compliment",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "talk",
-          "does": "gestures at a passerby who suddenly lights up like a candle"
-        },
-        {
-          "on": "GLOW",
-          "frame": "insert",
-          "who": "thing",
-          "thing": "glow effect",
-          "has": [
-            {
-              "thing": "glow effect",
-              "at": "front"
-            }
-          ],
-          "does": "a warm golden glow pulses from the person's chest, lighting their face"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "A small one lights them like a candle. A real one makes a lighthouse beam.",
-      "place": "the shop street",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "talk",
-          "does": "holds up fingers: small gap for candle, wide arms for beam"
-        },
-        {
-          "on": "candle",
-          "frame": "insert",
-          "who": "thing",
-          "thing": "candle glow",
-          "has": [
-            {
-              "thing": "candle glow",
-              "at": "front"
-            }
-          ],
-          "does": "a tiny flickering light hovers over a kid's head"
-        },
-        {
-          "on": "lighthouse",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "points upward; a massive beam sweeps the street like a searchlight"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "Last month, the mayor told the chef 'great soup' and the chef lit up the whole block.",
-      "place": "the shop street",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "mayor",
-            "chef"
-          ],
-          "face": {
-            "mayor": "smile",
-            "chef": "neutral"
-          },
-          "does": "mayor hands chef a bowl, says the words"
-        },
-        {
-          "on": "told",
-          "frame": "low",
-          "who": [
-            "mayor"
-          ],
-          "does": "Mayor argues, arms waving"
-        },
-        {
-          "on": "soup'",
-          "frame": "medium",
-          "who": [
-            "chef",
-            "mayor"
-          ],
-          "does": "Chef recoils, shocked"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "So nobody here gives compliments. The optometrist sells welding goggles. The cinema hands out sleep masks.",
-      "place": "the shop street",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "smirk",
-          "does": "shrugs, taps zipper over mouth"
-        },
-        {
-          "on": "compliments",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "face": "smirk",
-          "does": "crosses arms, looks away"
-        },
-        {
-          "on": "optometrist",
-          "frame": "medium",
-          "who": [
-            "optometrist"
-          ],
-          "face": "cool",
-          "does": "wears welding goggles, holds up a sign: 'COMPLIMENT PROOF'"
-        },
-        {
-          "on": "goggles",
-          "frame": "low",
-          "who": [
-            "optometrist"
-          ],
-          "does": "Optometrist recoils, shocked"
-        },
-        {
-          "on": "cinema",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "laugh",
-          "does": "takes a sleep mask from an usher, pulls it down"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "And me? I'm the quietest kid in town. I have not said a nice thing in 4 years. I'm proud of it.",
-      "place": "my bedroom",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": "smirk",
-          "does": "sits on bed, crosses arms, points to a chart: '0 COMPLIMENTS 1460 DAYS'"
-        },
-        {
-          "on": "quietest",
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "face": "smile",
-          "does": "close up, chin up, eyebrow raised"
-        },
-        {
-          "on": "said",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "shakes head firmly, arms crossed"
-        },
-        {
-          "on": "proud",
-          "frame": "insert",
-          "who": "thing",
-          "thing": "chart",
-          "has": [
-            {
-              "thing": "chart",
-              "at": "front"
-            }
-          ],
-          "does": "the chart has gold stars for every silent day"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "My sister Rosa is the opposite. She saves beetles from puddles. She names every stray cat. She shares her fries without counting.",
-      "place": "rosa's room",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "rosa",
-            "me"
-          ],
-          "face": {
-            "rosa": "happy",
-            "me": "bored"
-          },
-          "does": "rosa sits on bed, lifts a beetle onto a leaf"
-        },
-        {
-          "on": "the",
-          "frame": "low",
-          "who": [
-            "rosa"
-          ],
-          "face": "determined",
-          "does": "Rosa sits on bed, points at cats outside window"
-        },
-        {
-          "on": "she",
-          "frame": "medium",
-          "who": [
-            "rosa"
-          ],
-          "face": "happy",
-          "does": "Rosa sits on bed, holds up beetle jar, smiles"
-        },
-        {
-          "on": "names",
-          "frame": "medium",
-          "who": [
-            "me",
-            "rosa"
-          ],
-          "face": {
-            "me": "shock",
-            "rosa": "smile"
-          },
-          "does": "Me sits on bed, Rosa shows off cat names on wall"
-        },
-        {
-          "on": "shares",
-          "frame": "low",
-          "who": [
-            "me",
-            "rosa"
-          ],
-          "face": {
-            "me": "shock",
-            "rosa": "smile"
-          },
-          "does": "Rosa pushes whole fry carton to Me, keeps none"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "Then, on Tuesday, a storm collapsed the old mine. Rosa was inside. 30 feet down. The rescue ladder reached 12.",
-      "place": "the mine entrance",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": "scared",
-          "does": "runs up the hill, rain soaked, mine entrance gaping behind"
-        },
-        {
-          "on": "collapsed",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "face": "scared",
-          "does": "rocks and timbers block the shaft, only a dark hole remains"
-        },
-        {
-          "on": "rosa",
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "feet",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "ladder",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "Then I got an idea. A compliment bright enough could reach her. But I'd have to mean it.",
-      "place": "the mine entrance",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "snaps fingers, eyes go wide"
-        },
-        {
-          "on": "enough",
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "but",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "So I tried. 'Nice backpack.' A candle glow. It lit 2 feet of dirt.",
-      "place": "inside the mine",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": "worried",
-          "does": "stands at shaft edge, clears throat"
-        },
-        {
-          "on": "candle",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "lit",
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "'You're good at math.' A lantern. 8 feet. The beam hit rock.",
-      "place": "inside the mine",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "straightens up, tries louder"
-        },
-        {
-          "on": "lantern",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me cheers"
-        },
-        {
-          "on": "the",
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "does": "Me cheers"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "'You're the kindest person I know.' A spotlight. 19 feet. Still short.",
-      "place": "inside the mine",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "me"
-          ],
-          "face": "determined",
-          "does": "steps closer to shaft, voice cracks"
-        },
-        {
-          "on": "person",
-          "frame": "face",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        },
-        {
-          "on": "spotlight",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me points, sure of it"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "I was out of small ones. Except one. The thing I've never said because it makes me look weak.",
-      "place": "inside the mine",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
           "who": [
             "me"
           ],
           "face": "sad",
-          "does": "hands out, palms up, empty"
+          "does": "walks down rain-slick street, holds eviction notice"
         },
         {
-          "on": "one",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me argues, arms waving"
-        },
-        {
-          "on": "never",
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "does": "Me argues, arms waving"
-        },
-        {
-          "on": "weak",
+          "on": "rent's",
           "frame": "face",
           "who": [
             "me"
           ],
-          "face": "scared",
-          "does": "hand trembles on chest, breath shakes"
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "your",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "repo'd",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "black",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "shock",
+          "does": "picks up sleek black card from wet pavement"
+        },
+        {
+          "on": "under",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
         }
       ],
-      "scene": "glow"
+      "scene": "bunker"
     },
     {
-      "style": "town",
-      "line": "I closed my eyes. 'Rosa, you're the brave one. I've been jealous of you for 4 years.'",
-      "place": "inside the mine",
+      "style": "bunker",
+      "line": "Congratulations. You've been selected for the Bunker Experience. Survive 7 days. Win 1000000 dollars.",
+      "place": "city street night",
       "shots": [
         {
           "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "shock",
+          "does": "reads card aloud under streetlight"
+        },
+        {
+          "on": "been",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "bunker",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "survive",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "days",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "1000000",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "bunker"
+    },
+    {
+      "style": "bunker",
+      "line": "No catch listed. Just an address. A fingerprint scanner. A vault door. You walk in.",
+      "place": "bunker entrance",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": "nervous",
+          "does": "stands before massive vault door, finger on scanner"
+        },
+        {
+          "on": "address",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "walks toward vault door, reads address on card"
+        },
+        {
+          "on": "scanner",
           "frame": "face",
           "who": [
             "me"
           ],
           "face": "determined",
-          "does": "eyes shut tight, fists at sides"
+          "does": "presses finger to scanner, door hisses open"
         },
         {
-          "on": "you're",
+          "on": "door",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "happy",
+          "does": "steps through vault door as it opens"
+        },
+        {
+          "on": "walk",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "happy",
+          "does": "steps into white corridor, vault door seals behind"
+        }
+      ],
+      "scene": "bunker",
+      "holds": 5
+    },
+    {
+      "style": "bunker",
+      "line": "Inside: king bed. Stocked fridge. Hot shower. 4K screens. You're thinking: easiest million ever.",
+      "place": "bunker living area",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": "happy",
+          "does": "spins around taking in luxury: bed, fridge, shower, screens"
+        },
+        {
+          "on": "bed",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "fridge",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "happy",
+          "does": "opens fridge, packed with premium food, drinks, snacks"
+        },
+        {
+          "on": "shower",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "happy",
+          "does": "turns on shower, steam rises, best water pressure ever"
+        },
+        {
+          "on": "screens",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "smirk",
+          "does": "taps 4K screen, Netflix, games, everything unlocked"
+        },
+        {
+          "on": "thinking",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "million",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "bunker"
+    },
+    {
+      "style": "bunker",
+      "line": "Day 1 ends. Screen flashes: PENALTY: YOUR PHONE IS GONE. Your only lifeline — vanished.",
+      "place": "bunker living area",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "confused",
+          "does": "screen flashes red, timer hits 24:00:00, text appears"
+        },
+        {
+          "on": "screen",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        },
+        {
+          "on": "penalty",
           "frame": "medium",
           "who": [
             "me"
@@ -531,7 +270,123 @@
           "does": "Me points, sure of it"
         },
         {
-          "on": "one",
+          "on": "phone",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": "scared",
+          "does": "pat pockets, empty, phone vanished from nightstand"
+        },
+        {
+          "on": "only",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "does": "Me points, sure of it"
+        }
+      ],
+      "scene": "bunker"
+    },
+    {
+      "style": "bunker",
+      "line": "Day 2. LIGHTS OUT AT MIDNIGHT. You charge every battery. Midnight hits. Pitch black. You hear breathing in the vents.",
+      "place": "bunker living area",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "determined",
+          "does": "charges power banks, phones, flashlights, every outlet used"
+        },
+        {
+          "on": "midnight",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": "scared",
+          "does": "lights snap out, total darkness, only timer glows red"
+        },
+        {
+          "on": "every",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me cheers"
+        },
+        {
+          "on": "hits",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me cheers"
+        },
+        {
+          "on": "black",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me cheers"
+        },
+        {
+          "on": "breathing",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": "scared",
+          "does": "presses ear to vent grate, wet breathing echoes down"
+        }
+      ],
+      "scene": "bunker",
+      "holds": 6
+    },
+    {
+      "style": "bunker",
+      "line": "Day 3. HALF THE FOOD GONE. Pantry half-empty. Jax — the other contestant — swears they didn't take it.",
+      "place": "bunker pantry",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "jax"
+          ],
+          "face": {
+            "me": "angry",
+            "jax": "scared"
+          },
+          "does": "both stare at half-empty shelves, accusatory glares"
+        },
+        {
+          "on": "half",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "angry",
+          "does": "slams hand on shelf, points at empty spaces"
+        },
+        {
+          "on": "pantry",
+          "frame": "medium",
+          "who": [
+            "jax",
+            "me"
+          ],
+          "does": "Jax recoils, shocked"
+        },
+        {
+          "on": "jax",
           "frame": "low",
           "who": [
             "me"
@@ -539,352 +394,199 @@
           "does": "Me points, sure of it"
         },
         {
-          "on": "jealous",
-          "frame": "insert",
-          "who": "thing",
-          "thing": "searchlight beam",
-          "has": [
-            {
-              "thing": "searchlight beam"
-            }
+          "on": "swears",
+          "frame": "face",
+          "who": [
+            "jax"
           ],
-          "does": "massive beam punches through rock like a lightsaber, 30 feet down"
+          "face": "scared",
+          "does": "holds up hands, backs away, I didn't touch it, swear"
         }
       ],
-      "scene": "glow"
+      "scene": "bunker",
+      "holds": 5
     },
     {
-      "style": "town",
-      "line": "The sky went white. A beam the size of a searchlight punched through the rock. It found her.",
-      "place": "inside the mine",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "me"
-          ],
-          "face": "shock",
-          "does": "ground shakes, beam visible from space, clouds split"
-        },
-        {
-          "on": "searchlight",
-          "frame": "medium",
-          "who": [
-            "rosa",
-            "me"
-          ],
-          "does": "Rosa recoils, shocked"
-        },
-        {
-          "on": "rock",
-          "frame": "medium",
-          "who": [
-            "rosa"
-          ],
-          "does": "Rosa recoils, shocked"
-        }
-      ],
-      "scene": "glow",
-      "holds": 3
-    },
-    {
-      "style": "town",
-      "line": "But it wouldn't dim. The whole town squinted. Dogs howled. The sleep mask guy sold out in 6 minutes.",
-      "place": "the shop street again",
+      "style": "bunker",
+      "line": "Day 4. WATER RATIONED. ONE LITER PER PERSON. Jax looks weak. Screen flashes: OFFER: $100,000 TO LEAVE NOW. FORFEIT THE MILLION.",
+      "place": "bunker living area",
       "shots": [
         {
           "on": 0,
           "frame": "wide",
           "who": [
             "me",
-            "rosa"
+            "jax"
           ],
           "face": {
-            "me": "scream",
-            "rosa": "oh"
+            "me": "sad",
+            "jax": "sad"
           },
-          "does": "beam still blazing, they float down market street like a comet"
+          "does": "both stare at two 1L water bottles on table, Jax trembling"
         },
         {
-          "on": "squinted",
-          "frame": "medium",
-          "who": [
-            "optometrist",
-            "mayor",
-            "chef"
-          ],
-          "face": "squint",
-          "does": "everyone shields eyes, optometrist's goggles reflect the beam"
-        },
-        {
-          "on": "dogs",
+          "on": "rationed",
           "frame": "medium",
           "who": [
             "me"
           ],
-          "does": "Me points, sure of it"
+          "face": "determined",
+          "does": "picks up water bottle, weighs it, mind racing"
         },
         {
-          "on": "sleep",
+          "on": "liter",
+          "frame": "face",
+          "who": [
+            "jax"
+          ],
+          "does": "Jax recoils, shocked"
+        },
+        {
+          "on": "jax",
           "frame": "medium",
           "who": [
-            "rosa",
-            "me"
+            "jax"
           ],
-          "does": "Rosa recoils, shocked"
+          "does": "Jax recoils, shocked"
         },
         {
-          "on": "out",
-          "frame": "low",
+          "on": "screen",
+          "frame": "wide",
           "who": [
-            "rosa"
+            "jax"
           ],
-          "does": "Rosa recoils, shocked"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "Rosa climbed up, blinking. She looked at me. 'You're the brave one. You came for me.'",
-      "place": "the shop street again",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "rosa",
-            "me"
-          ],
-          "face": {
-            "rosa": "smile",
-            "me": "shock"
-          },
-          "does": "rosa stands on ground, beams fading, wipes eyes"
+          "does": "Jax recoils, shocked"
         },
         {
-          "on": "blinking",
-          "frame": "low",
-          "who": [
-            "me"
-          ],
-          "does": "Me recoils, shocked"
-        },
-        {
-          "on": "she",
-          "frame": "low",
-          "who": [
-            "rosa"
-          ],
-          "does": "Rosa peeks, looking around"
-        },
-        {
-          "on": "'you're",
+          "on": "offer",
           "frame": "medium",
           "who": [
             "me",
-            "rosa"
-          ],
-          "does": "Me recoils, shocked"
-        }
-      ],
-      "scene": "glow"
-    },
-    {
-      "style": "town",
-      "line": "The second beam hit the optometrist's roof. He still wears welding goggles to work.",
-      "place": "the shop street again",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "optometrist"
-          ],
-          "face": "neutral",
-          "does": "rosa's beam arcs up, punches hole in optometrist roof, tiles rain down"
-        },
-        {
-          "on": "roof",
-          "frame": "low",
-          "who": [
-            "optometrist"
-          ],
-          "does": "Optometrist cheers"
-        },
-        {
-          "on": "still",
-          "frame": "medium",
-          "who": [
-            "optometrist"
-          ],
-          "does": "Optometrist cheers"
-        },
-        {
-          "on": "work",
-          "frame": "wide",
-          "who": [
-            "optometrist",
-            "me",
-            "rosa"
+            "jax"
           ],
           "face": {
-            "optometrist": "cool",
-            "me": "laugh",
-            "rosa": "smile"
+            "me": "shock",
+            "jax": "happy"
           },
-          "does": "all three stand by the hole, goggles glinting"
+          "does": "screen flashes green: OFFER: $100,000 TO LEAVE NOW. FORFEIT THE MILLION."
+        },
+        {
+          "on": "now",
+          "frame": "low",
+          "who": [
+            "jax"
+          ],
+          "does": "Jax recoils, shocked"
+        },
+        {
+          "on": "forfeit",
+          "frame": "low",
+          "who": [
+            "me"
+          ],
+          "does": "Me peeks, looking around"
         }
       ],
-      "scene": "glow"
+      "scene": "bunker",
+      "holds": 8
     }
   ],
   "voice": {
     "provider": "free",
-    "id": "en-US-AnaNeural"
+    "id": "en-US-GuyNeural"
   },
   "cast": [
     {
       "name": "me",
       "preset": "kid",
-      "why": "the quiet narrator who never gives compliments"
+      "why": "broke contestant fighting for survival"
     },
     {
-      "name": "rosa",
-      "preset": "sister",
-      "why": "the kind sister trapped in the mine"
-    },
-    {
-      "name": "mayor",
-      "preset": "rich guy",
-      "why": "gave a compliment and lit up the block"
-    },
-    {
-      "name": "chef",
-      "preset": "chef",
-      "why": "lit up the whole block from a compliment"
-    },
-    {
-      "name": "optometrist",
-      "preset": "doctor",
-      "why": "sells welding goggles, still wears them at the end"
+      "name": "jax",
+      "preset": "brother",
+      "why": "other contestant, desperate, maybe lying"
     }
   ],
   "places": [
     {
-      "name": "the shop street",
+      "name": "city street night",
       "lines": [
-        "1-4"
+        "1-2"
       ],
-      "build": "world:market",
-      "theme": "sunny",
-      "seed": 7421
+      "build": "world:city",
+      "theme": "night",
+      "seed": 8842
     },
     {
-      "name": "my bedroom",
+      "name": "bunker entrance",
       "lines": [
-        "5"
-      ],
-      "build": "building:house:bedroom",
-      "theme": "sunny",
-      "seed": 7421
-    },
-    {
-      "name": "rosa's room",
-      "lines": [
-        "6"
-      ],
-      "build": "building:house:bedroom",
-      "theme": "sunny",
-      "seed": 7421
-    },
-    {
-      "name": "the mine entrance",
-      "lines": [
-        "7-8"
+        "3"
       ],
       "build": "world:hills",
-      "theme": "autumn",
-      "seed": 7421
+      "theme": "night",
+      "seed": 8842
     },
     {
-      "name": "inside the mine",
+      "name": "bunker living area",
       "lines": [
-        "9-14"
+        "4-6",
+        "8"
       ],
       "build": "world:hills",
-      "theme": "autumn",
-      "seed": 7421
+      "theme": "artificial",
+      "seed": 8842
     },
     {
-      "name": "the shop street again",
+      "name": "bunker pantry",
       "lines": [
-        "15-17"
+        "7"
       ],
-      "build": "world:market",
-      "theme": "sunny",
-      "seed": 7421
+      "build": "world:hills",
+      "theme": "artificial",
+      "seed": 8842
     }
   ],
   "models": {
-    "the mine entrance": [
-      "mine cart",
-      "wooden support beams",
-      "lantern"
+    "bunker entrance": [
+      "vault door",
+      "fingerprint scanner",
+      "keypad"
     ],
-    "inside the mine": [
-      "mine cart",
-      "pickaxe",
-      "glowing crystals",
-      "wooden beams",
-      "rope ladder"
+    "bunker living area": [
+      "king bed",
+      "fridge",
+      "shower",
+      "4K screen",
+      "timer display",
+      "vent grate"
     ],
-    "the shop street": [
-      "market stall",
-      "awning",
-      "bench",
-      "street lamp"
-    ],
-    "my bedroom": [
-      "bed",
-      "desk",
-      "hoodie on chair"
-    ],
-    "rosa's room": [
-      "stuffed animals",
-      "beetle jar",
-      "cat bed",
-      "fries bag"
+    "bunker pantry": [
+      "shelves",
+      "water bottles",
+      "food packages",
+      "ration cards"
     ]
   },
   "make": {
-    "glow effect": [
-      {
-        "shape": "ball",
-        "color": "#ffd700",
-        "size": 1.5
-      }
-    ],
-    "candle glow": [
-      {
-        "shape": "ball",
-        "color": "#ffaa00",
-        "size": 0.5
-      }
-    ],
-    "chart": [
+    "timer": [
       {
         "shape": "box",
-        "color": "#ffffff",
-        "size": 1.2
+        "color": "#ff0000",
+        "size": 2
       }
     ],
-    "searchlight beam": [
+    "black card": [
+      {
+        "shape": "box",
+        "color": "#0a0a0a",
+        "size": 1
+      }
+    ],
+    "water bottle": [
       {
         "shape": "stick",
-        "color": "#ffffff",
-        "size": 8
+        "color": "#00bfff",
+        "size": 1
       }
     ]
   },

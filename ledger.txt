@@ -1,51 +1,24 @@
-line 1 at the shop street: "In this town, every compliment makes the person GLOW."
-  people: (no blocking)
-  things: glow effect on the front (me)
-line 2 at the shop street: "A small one lights them like a candle. A real one makes a li"
-  people: (no blocking)
-  things: glow effect on the front (me); candle glow on the front (me)
-line 3 at the shop street: "Last month, the mayor told the chef 'great soup' and the che"
-  people: (no blocking)
-  things: glow effect on the front (me); candle glow on the front (me)
-line 4 at the shop street: "So nobody here gives compliments. The optometrist sells weld"
-  people: (no blocking)
-  things: glow effect on the front (me); candle glow on the front (me)
-line 5 at my bedroom: "And me? I'm the quietest kid in town. I have not said a nice"
-  people: (no blocking)
-  things: chart on the front (me)
-line 6 at rosa's room: "My sister Rosa is the opposite. She saves beetles from puddl"
+line 1 at city street night: "You're broke. Rent's late. Your car got repo'd. Then a black"
   people: (no blocking)
   things: (none)
-line 7 at the mine entrance: "Then, on Tuesday, a storm collapsed the old mine. Rosa was i"
+line 2 at city street night: "Congratulations. You've been selected for the Bunker Experie"
   people: (no blocking)
   things: (none)
-line 8 at the mine entrance: "Then I got an idea. A compliment bright enough could reach h"
+line 3 at bunker entrance: "No catch listed. Just an address. A fingerprint scanner. A v"
   people: (no blocking)
   things: (none)
-line 9 at inside the mine: "So I tried. 'Nice backpack.' A candle glow. It lit 2 feet of"
+line 4 at bunker living area: "Inside: king bed. Stocked fridge. Hot shower. 4K screens. Yo"
   people: (no blocking)
   things: (none)
-line 10 at inside the mine: "'You're good at math.' A lantern. 8 feet. The beam hit rock."
+line 5 at bunker living area: "Day 1 ends. Screen flashes: PENALTY: YOUR PHONE IS GONE. You"
+  people: (no blocking)
+  things: phone HELD by me
+line 6 at bunker living area: "Day 2. LIGHTS OUT AT MIDNIGHT. You charge every battery. Mid"
+  people: (no blocking)
+  things: phone HELD by me
+line 7 at bunker pantry: "Day 3. HALF THE FOOD GONE. Pantry half-empty. Jax — the othe"
   people: (no blocking)
   things: (none)
-line 11 at inside the mine: "'You're the kindest person I know.' A spotlight. 19 feet. St"
+line 8 at bunker living area: "Day 4. WATER RATIONED. ONE LITER PER PERSON. Jax looks weak."
   people: (no blocking)
-  things: (none)
-line 12 at inside the mine: "I was out of small ones. Except one. The thing I've never sa"
-  people: (no blocking)
-  things: (none)
-line 13 at inside the mine: "I closed my eyes. 'Rosa, you're the brave one. I've been jea"
-  people: (no blocking)
-  things: searchlight beam down (me)
-line 14 at inside the mine: "The sky went white. A beam the size of a searchlight punched"
-  people: (no blocking)
-  things: searchlight beam down (me)
-line 15 at the shop street again: "But it wouldn't dim. The whole town squinted. Dogs howled. T"
-  people: (no blocking)
-  things: (none)
-line 16 at the shop street again: "Rosa climbed up, blinking. She looked at me. 'You're the bra"
-  people: (no blocking)
-  things: (none)
-line 17 at the shop street again: "The second beam hit the optometrist's roof. He still wears w"
-  people: (no blocking)
-  things: (none)
+  things: phone HELD by me
